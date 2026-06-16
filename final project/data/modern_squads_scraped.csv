@@ -1,0 +1,123 @@
+National_Team,Player,Position,Market_Value
+Argentina,Emiliano Martínez,Goalkeeper,€32.00m
+Argentina,Juan Musso,Goalkeeper,€20.00m
+Argentina,Gerónimo Rulli,Goalkeeper,€6.00m
+Argentina,Franco Armani,Goalkeeper,€5.00m
+Argentina,Esteban Andrada,Goalkeeper,€5.00m
+Argentina,Cristian Romero,Centre-Back,€35.00m
+Argentina,Lisandro Martínez,Centre-Back,€25.00m
+Argentina,Juan Foyth,Centre-Back,€20.00m
+Argentina,Marcos Senesi,Centre-Back,€18.00m
+Argentina,Lucas Martínez Quarta,Centre-Back,€15.00m
+Argentina,Facundo Medina,Centre-Back,€10.00m
+Argentina,Nicolás Otamendi,Centre-Back,€6.00m
+Argentina,Germán Pezzella,Centre-Back,€5.00m
+Argentina,Nehuén Pérez,Centre-Back,€4.00m
+Argentina,Nicolás Tagliafico,Left-Back,€18.00m
+Argentina,Marcos Acuña,Left-Back,€15.00m
+Argentina,Gonzalo Montiel,Right-Back,€17.00m
+Argentina,Nahuel Molina,Right-Back,€10.00m
+Argentina,Guido Rodríguez,Defensive Midfield,€25.00m
+Argentina,Leandro Paredes,Defensive Midfield,€20.00m
+Argentina,Rodrigo De Paul,Central Midfield,€40.00m
+Argentina,Exequiel Palacios,Central Midfield,€15.00m
+Argentina,Alexis Mac Allister,Central Midfield,€10.00m
+Argentina,Enzo Fernández,Central Midfield,€5.00m
+Argentina,Emiliano Buendía,Attacking Midfield,€35.00m
+Argentina,Giovani Lo Celso,Attacking Midfield,€22.00m
+Argentina,Manuel Lanzini,Attacking Midfield,€10.00m
+Argentina,Lucas Ocampos,Left Winger,€30.00m
+Argentina,Nico González,Left Winger,€24.00m
+Argentina,Thiago Almada,Left Winger,€20.00m
+Argentina,Papu Gómez,Left Winger,€6.00m
+Argentina,Lionel Messi,Right Winger,€60.00m
+Argentina,Ángel Di María,Right Winger,€15.00m
+Argentina,Maximiliano Meza,Right Winger,€8.00m
+Argentina,Paulo Dybala,Second Striker,€50.00m
+Argentina,Ángel Correa,Second Striker,€40.00m
+Argentina,Joaquín Correa,Second Striker,€30.00m
+Argentina,Lautaro Martínez,Centre-Forward,€80.00m
+Argentina,Julián Alvarez,Centre-Forward,€20.00m
+Argentina,Lucas Boyé,Centre-Forward,€5.00m
+France,Mike Maignan,Goalkeeper,€45.00m
+France,Alban Lafont,Goalkeeper,€16.00m
+France,Alphonse Areola,Goalkeeper,€8.00m
+France,Hugo Lloris,Goalkeeper,€3.00m
+France,Steve Mandanda,Goalkeeper,€1.00m
+France,William Saliba,Centre-Back,€65.00m
+France,Dayot Upamecano,Centre-Back,€60.00m
+France,Benjamin Pavard,Centre-Back,€40.00m
+France,Benoît Badiashile,Centre-Back,€40.00m
+France,Ibrahima Konaté,Centre-Back,€38.00m
+France,Raphaël Varane,Centre-Back,€35.00m
+France,Axel Disasi,Centre-Back,€30.00m
+France,Presnel Kimpembe,Centre-Back,€28.00m
+France,Theo Hernández,Left-Back,€60.00m
+France,Lucas Hernández,Left-Back,€45.00m
+France,Ferland Mendy,Left-Back,€25.00m
+France,Adrien Truffert,Left-Back,€18.00m
+France,Lucas Digne,Left-Back,€15.00m
+France,Jules Koundé,Right-Back,€60.00m
+France,Jonathan Clauss,Right-Back,€14.00m
+France,Aurélien Tchouaméni,Defensive Midfield,€85.00m
+France,Boubacar Kamara,Defensive Midfield,€30.00m
+France,Youssouf Fofana,Defensive Midfield,€25.00m
+France,N'Golo Kanté,Defensive Midfield,€15.00m
+France,Eduardo Camavinga,Central Midfield,€85.00m
+France,Adrien Rabiot,Central Midfield,€40.00m
+France,Mattéo Guendouzi,Central Midfield,€25.00m
+France,Jordan Veretout,Central Midfield,€16.00m
+France,Paul Pogba,Central Midfield,€15.00m
+France,Kingsley Coman,Left Winger,€65.00m
+France,Moussa Diaby,Right Winger,€50.00m
+France,Antoine Griezmann,Second Striker,€25.00m
+France,Kylian Mbappé,Centre-Forward,€180.00m
+France,Christopher Nkunku,Centre-Forward,€80.00m
+France,Randal Kolo Muani,Centre-Forward,€80.00m
+France,Ousmane Dembélé,Centre-Forward,€60.00m
+France,Marcus Thuram,Centre-Forward,€32.00m
+France,Karim Benzema,Centre-Forward,€25.00m
+France,Wissam Ben Yedder,Centre-Forward,€15.00m
+France,Olivier Giroud,Centre-Forward,€4.00m
+Brazil,Alisson,Goalkeeper,€60.00m
+Brazil,Ederson,Goalkeeper,€50.00m
+Brazil,Weverton,Goalkeeper,€6.00m
+Brazil,Santos,Goalkeeper,€3.50m
+Brazil,Everson,Goalkeeper,€3.00m
+Brazil,Marquinhos,Centre-Back,€75.00m
+Brazil,Éder Militão,Centre-Back,€60.00m
+Brazil,Roger Ibañez,Centre-Back,€25.00m
+Brazil,Gabriel,Centre-Back,€25.00m
+Brazil,Bremer,Centre-Back,€20.00m
+Brazil,Danilo,Centre-Back,€15.00m
+Brazil,Felipe,Centre-Back,€8.00m
+Brazil,Léo Ortiz,Centre-Back,€7.50m
+Brazil,Thiago Silva,Centre-Back,€2.50m
+Brazil,Renan Lodi,Left-Back,€20.00m
+Brazil,Alex Telles,Left-Back,€18.00m
+Brazil,Alex Sandro,Left-Back,€12.00m
+Brazil,Guilherme Arana,Left-Back,€11.00m
+Brazil,Emerson Royal,Right-Back,€25.00m
+Brazil,Dani Alves,Right-Back,€1.00m
+Brazil,Fabinho,Defensive Midfield,€60.00m
+Brazil,Casemiro,Defensive Midfield,€60.00m
+Brazil,Bruno Guimarães,Central Midfield,€30.00m
+Brazil,Arthur Melo,Central Midfield,€25.00m
+Brazil,Fred,Central Midfield,€22.00m
+Brazil,Danilo,Central Midfield,€18.00m
+Brazil,Gerson,Central Midfield,€18.00m
+Brazil,Neymar,Attacking Midfield,€90.00m
+Brazil,Lucas Paquetá,Attacking Midfield,€35.00m
+Brazil,Philippe Coutinho,Attacking Midfield,€18.00m
+Brazil,Everton Ribeiro,Attacking Midfield,€7.00m
+Brazil,Vinicius Junior,Left Winger,€100.00m
+Brazil,Raphinha,Left Winger,€40.00m
+Brazil,Gabriel Martinelli,Left Winger,€28.00m
+Brazil,Rodrygo,Right Winger,€40.00m
+Brazil,Antony,Right Winger,€25.00m
+Brazil,Gabriel Jesus,Centre-Forward,€60.00m
+Brazil,Richarlison,Centre-Forward,€55.00m
+Brazil,Roberto Firmino,Centre-Forward,€38.00m
+Brazil,Matheus Cunha,Centre-Forward,€30.00m
+Brazil,Gabriel Barbosa,Centre-Forward,€26.00m
+Brazil,Pedro,Centre-Forward,€12.00m
